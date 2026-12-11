@@ -1,0 +1,187 @@
+:root {
+  color-scheme: light dark;
+  --bg: var(--tg-theme-bg-color, #f7f3ea);
+  --text: var(--tg-theme-text-color, #221d15);
+  --hint: var(--tg-theme-hint-color, #7a7264);
+  --button: var(--tg-theme-button-color, #8a4b16);
+  --button-text: var(--tg-theme-button-text-color, #ffffff);
+  --card-bg: var(--tg-theme-secondary-bg-color, #ffffff);
+  --line: rgba(120, 90, 40, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  letter-spacing: 0.01em;
+}
+
+.subtitle {
+  margin: 0 0 18px;
+  color: var(--hint);
+  line-height: 1.45;
+}
+
+.search-row input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card-bg);
+  color: var(--text);
+  font-size: 16px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.chip {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 13px;
+  background: transparent;
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.chip.active {
+  background: var(--button);
+  border-color: var(--button);
+  color: var(--button-text);
+}
+
+.status {
+  color: var(--hint);
+  min-height: 20px;
+}
+
+.card-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.card-item button {
+  width: 100%;
+  text-align: left;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card-bg);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.card-item .card-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.card-item .card-meta {
+  display: block;
+  color: var(--hint);
+  font-size: 13px;
+}
+
+.fav-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--hint);
+}
+
+.horoscope {
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card-bg);
+  line-height: 1.5;
+}
+
+.horoscope h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.horoscope p {
+  margin: 6px 0;
+}
+
+.back {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 14px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.detail {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card-bg);
+  line-height: 1.6;
+}
+
+.detail-category {
+  margin: 0 0 6px;
+  color: var(--hint);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.detail h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+.detail p {
+  margin: 0 0 10px;
+}
+
+.source {
+  color: var(--hint);
+  font-size: 13px;
+}
+
+.fav-button {
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  padding: 11px 18px;
+  background: var(--button);
+  color: var(--button-text);
+  font-size: 15px;
+  cursor: pointer;
+}

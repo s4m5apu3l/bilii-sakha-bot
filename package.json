@@ -1,0 +1,14 @@
+{
+  "name": "bilii-sakha-bot",
+  "private": true,
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  },
+  "scripts": {
+    "build:cards": "python scripts/build_tgcloud.py",
+    "deploy": "npm run build:cards && tgcloud push",
+    "status": "tgcloud status",
+    "webhook": "tgcloud webhook",
+    "run": "tgcloud run"
+  }
+}
